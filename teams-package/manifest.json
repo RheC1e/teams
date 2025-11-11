@@ -27,16 +27,15 @@
     {
       "entityId": "rhema-dashboard",
       "name": "Rhema 控制台",
-      "contentUrl": "https://your-vercel-domain.vercel.app/",
-      "websiteUrl": "https://your-vercel-domain.vercel.app/",
+      "contentUrl": "https://teams-mu.vercel.app/",
+      "websiteUrl": "https://teams-mu.vercel.app/",
       "scopes": [
         "personal"
       ]
     }
   ],
   "validDomains": [
-    "your-vercel-domain.vercel.app",
-    "localhost"
+    "teams-mu.vercel.app"
   ],
   "webApplicationInfo": {
     "id": "f2ae1812-de3c-47e0-8663-a8374a559401",
